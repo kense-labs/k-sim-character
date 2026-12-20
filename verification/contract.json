@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 角色运动学移动控制器，执行最大爬坡角与台阶跨越高度判定，超坡角时阻止爬升并保持贴地。",
+  "domain": "地面坡角(0..90°)、最大爬坡角、台阶高度与最大跨步高共 24 组角色控制验证。",
+  "mutant": [
+    "    let blocked = (req.slope_deg > req.max_slope_deg) || (req.step_height > req.max_step_height);",
+    "    let blocked = req.step_height > req.max_step_height;"
+  ]
+}

@@ -1,6 +1,6 @@
 # k-sim-character
 
-K1509 · 角色移动控制 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1509 · 角色移动控制 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 角色运动学移动控制器，执行最大爬坡角与台阶跨越高度判定，超坡角时阻止爬升并保持贴地。
 
@@ -11,7 +11,7 @@ K1509 · 角色移动控制 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import sim_character;`：
 
 ```sh
-k add kense-labs/k-sim-character --version "^0.1.0"
+k add kense-labs/k-sim-character --version "^0.1.1"
 k lock
 k audit
 ```

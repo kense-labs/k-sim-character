@@ -1,7 +1,7 @@
 namespace sim_character;
 
 import std;
-import .internal.core;
+import .internal.sim_character_core;
 
 struct CharMoveSpec {
     pos_x:           i64 = 0,
@@ -37,7 +37,7 @@ fn move_controller(req: CharMoveSpec&) -> CharMoveResult {
     return CharMoveResult {
         ok:      true,
         rc:      0,
-        new_x:   core::apply_move(req.pos_x, req.move_dx, blocked),
+        new_x:   sim_character_core::apply_move(req.pos_x, req.move_dx, blocked),
         blocked: blocked,
     };
 }

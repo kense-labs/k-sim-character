@@ -1,4 +1,4 @@
-namespace core;
+namespace sim_character_core;
 
 import std;
 

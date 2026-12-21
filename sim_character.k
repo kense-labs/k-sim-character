@@ -19,14 +19,14 @@ struct CharMoveResult {
     blocked: bool = false,
 }
 
-fn character_diagnostic(rc: i64) -> const u8[:] {
+inline fn character_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_slope_angle"; }
     if rc == 2 { return "negative_step_height"; }
     return "unknown_error";
 }
 
-fn move_controller(req: CharMoveSpec&) -> CharMoveResult {
+inline fn move_controller(req: CharMoveSpec&) -> CharMoveResult {
     if req.slope_deg < 0 || req.slope_deg > 90 || req.max_slope_deg < 0 || req.max_slope_deg > 90 {
         return CharMoveResult { ok: false, rc: 1, .. };
     }
